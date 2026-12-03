@@ -1356,7 +1356,7 @@ const POP8 = new Uint8Array(256).map((_, i) => { let c = 0, v = i; while (v) { c
    Built from the public pokemontcg.io data (tools/build-cards.py). Loaded once from our own site, kept in Cache Storage,
    so matching needs no outside server. Ranking is local, so a half-read name ("ikachuVI") or a lone number still finds the card. */
 const PROMO = /^(svp|swshp|smp|xyp|bwp|dpp|np|hsp|basep|mep)$|^mcd/;
-const CARDS_URL = "pkmon-cards.json", CARDS_V = "2026-09-16";
+const CARDS_URL = "pkmon-cards.json", CARDS_V = "2026-11-08";
 const CardIndex = {
   cards: null, sets: null, loading: null, failedAt: 0, v: null, KEY: "https://pkmon.local/cards-" + CARDS_V + ".json",
   norm: s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, ""),
